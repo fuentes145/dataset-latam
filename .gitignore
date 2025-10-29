@@ -1,0 +1,40 @@
+# Virtual environments
+.venv/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Editors/OS
+.DS_Store
+.idea/
+.vscode/
+Contexto.md
+
+.vscode/
+
+# Env vars
+.env
+
+# Logs / PIDs
+*.log
+*.pid
+
+# Data artifacts to ignore (keep only finals)
+data/raw/*partial*
+data/raw/*progress*
+data/raw/*.log
+data/raw/*.pid
+
+data/processed/*partial*
+data/processed/*progress*
+data/processed/*.log
+data/processed/*.pid
+data/processed/*prev*
+
